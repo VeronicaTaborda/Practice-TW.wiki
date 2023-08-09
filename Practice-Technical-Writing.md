@@ -11,4 +11,6 @@ Welcome to the Practice-TW wiki!
 
 Contact me at: [alex.ta.ag@gmail.com](mailto:alex.ta.ag@gmail.com)
 
+WhatsApp Image 2022-11-28 at 7.57.35 PM.jpeg
+
 
