@@ -18,8 +18,6 @@ Contact me at: [alex.ta.ag@gmail.com](mailto:alex.ta.ag@gmail.com)
 
 
 ## Imagen
-<a href="url"><img src="https://github.com/VeronicaTaborda/Practice-TW/blob/main/WhatsApp%20Image%202022-11-28%20at%207.57.35%20PM.jpeg" align="left" height="500" width="450" ></a>
-
 
 ![](https://github.com/VeronicaTaborda/Practice-TW/blob/main/WhatsApp%20Image%202022-11-28%20at%207.57.35%20PM.jpeg)
 
