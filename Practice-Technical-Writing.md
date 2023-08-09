@@ -2,10 +2,12 @@ Welcome to the Practice-TW wiki!
 
 # Table of Contents
 1. [Título](#Título)
-2. [Subtítulo](#Subtítulo)
+2. [Subtítulo](##Subtítulo)
+3. [Imagen] (Imagen)
 
 # Título 
 ## Subtítulo
+## Imagen
 
 |col1|col2|col3|
 ---|---|---
@@ -15,6 +17,6 @@ Welcome to the Practice-TW wiki!
 
 Contact me at: [alex.ta.ag@gmail.com](mailto:alex.ta.ag@gmail.com)
 
-WhatsApp Image 2022-11-28 at 7.57.35 PM.jpeg
 
+## Imagen
 
